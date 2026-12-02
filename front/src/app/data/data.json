@@ -125124,5 +125124,5147 @@
       ],
       "special_events": []
     }
+  },
+  {
+    "id": 10088,
+    "chara_id_card": 1086,
+    "rarity": 1,
+    "effect_table_id": 10088,
+    "unique_effect_id": null,
+    "command_id": 106,
+    "skill_set_id": 9081086,
+    "support_card_type": 1,
+    "card_chara_name": "Mejiro Ramonu",
+    "prefered_type_id": 4,
+    "prefered_type": "Intelligence",
+    "effects": [
+      {
+        "0lb": 15,
+        "1lb": 16,
+        "2lb": 17,
+        "3lb": 18,
+        "mlb": 20,
+        "type": 1,
+        "type_name": "Friendship Bonus"
+      },
+      {
+        "0lb": 15,
+        "1lb": 16,
+        "2lb": 18,
+        "3lb": 20,
+        "mlb": 20,
+        "type": 14,
+        "type_name": "Initial Friendship Gauge"
+      },
+      {
+        "0lb": 1,
+        "1lb": 2,
+        "2lb": 3,
+        "3lb": 5,
+        "mlb": 5,
+        "type": 15,
+        "type_name": "Race Bonus"
+      },
+      {
+        "0lb": 5,
+        "1lb": 6,
+        "2lb": 8,
+        "3lb": 10,
+        "mlb": 10,
+        "type": 16,
+        "type_name": "Fan Bonus"
+      },
+      {
+        "0lb": 20,
+        "1lb": 25,
+        "2lb": 30,
+        "3lb": 35,
+        "mlb": 35,
+        "type": 19,
+        "type_name": "Specialty Priority"
+      },
+      {
+        "0lb": -1,
+        "1lb": -1,
+        "2lb": -1,
+        "3lb": -1,
+        "mlb": 1,
+        "type": 30,
+        "type_name": "Skill Point Bonus"
+      },
+      {
+        "0lb": 2,
+        "1lb": 2,
+        "2lb": 2,
+        "3lb": 2,
+        "mlb": 3,
+        "type": 31,
+        "type_name": "Wit Friendship Recovery"
+      }
+    ],
+    "hints_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 200362,
+        "skill_data": {
+          "id": 200362,
+          "rarity": 1,
+          "group_id": 20036,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "straight_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 300000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Straightaway Adept",
+          "skill_desc": "Slightly increase velocity on a straight."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200432,
+        "skill_data": {
+          "id": 200432,
+          "rarity": 1,
+          "group_id": 20043,
+          "icon_id": 20061,
+          "grade_value": 129,
+          "condition_1": "always==1",
+          "skill_time_active": 0,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 10,
+          "ability_value": 9000,
+          "skill_name": "Focus",
+          "skill_desc": "Slightly decrease time lost to slow starts."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201032,
+        "skill_data": {
+          "id": 201032,
+          "rarity": 1,
+          "group_id": 20103,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==2&straight_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Mile Straightaways ○",
+          "skill_desc": "Slightly increase velocity on a straight. (Mile)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201052,
+        "skill_data": {
+          "id": 201052,
+          "rarity": 1,
+          "group_id": 20105,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==2&phase_random==1&order_rate<=50",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Shifting Gears",
+          "skill_desc": "Slightly increase passing ability when positioned toward the front mid-race. (Mile)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201042,
+        "skill_data": {
+          "id": 201042,
+          "rarity": 1,
+          "group_id": 20104,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==2&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Mile Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Mile)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201102,
+        "skill_data": {
+          "id": 201102,
+          "rarity": 1,
+          "group_id": 20110,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&straight_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Medium Straightaways ○",
+          "skill_desc": "Slightly increase velocity on a straight. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201702,
+        "skill_data": {
+          "id": 201702,
+          "rarity": 1,
+          "group_id": 20170,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&is_lastspurt==1&corner==0&order_rate>=20&order_rate<=60",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "All I've Got",
+          "skill_desc": "Slightly increase velocity when well-positioned on a straight in the last spurt. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202432,
+        "skill_data": {
+          "id": 202432,
+          "rarity": 1,
+          "group_id": 20243,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&running_style==2&phase_laterhalf_random==1&distance_diff_top<=10",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 500,
+          "skill_name": "Steady Gait",
+          "skill_desc": "Very slightly increase velocity and acceleration upon approaching late-race when leading or within 4 lengths of the lead. (Pace, Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202532,
+        "skill_data": {
+          "id": 202532,
+          "rarity": 1,
+          "group_id": 20253,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==2&phase_random==1@distance_type==3&phase_random==1",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Graceful Gait",
+          "skill_desc": "Slightly increase velocity mid-race. (Mile/Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "stat_hint",
+        "stats": [
+          {
+            "stat_id": "Unknown",
+            "value": 6
+          },
+          {
+            "stat_id": "Unknown",
+            "value": 5
+          }
+        ]
+      }
+    ],
+    "hints_event_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 201112,
+        "skill_data": {
+          "id": 201112,
+          "rarity": 1,
+          "group_id": 20111,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Medium Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Medium)"
+        },
+        "hint_level": 1
+      }
+    ],
+    "all_events": {
+      "dates": [],
+      "chain_events": [],
+      "random_events": [
+        {
+          "name": "A Single Glance",
+          "choices": [
+            {
+              "option": "……よ、喜んで！！",
+              "rewards": [
+                {
+                  "type": "Mood",
+                  "value": "+1"
+                },
+                {
+                  "type": "Potential",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            },
+            {
+              "option": "……本、面白かった？",
+              "rewards": [
+                {
+                  "type": "Intelligence",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "To Best Serve",
+          "choices": [
+            {
+              "option": "スピードトレーニングに努める",
+              "rewards": [
+                {
+                  "type": "Speed",
+                  "value": "+10"
+                },
+                {
+                  "type": "Stamina",
+                  "value": "+5"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            },
+            {
+              "option": "コーナリングの技術を磨く",
+              "rewards": [
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 201112
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "special_events": []
+    }
+  },
+  {
+    "id": 10089,
+    "chara_id_card": 1094,
+    "rarity": 1,
+    "effect_table_id": 10089,
+    "unique_effect_id": null,
+    "command_id": 101,
+    "skill_set_id": 9081094,
+    "support_card_type": 1,
+    "card_chara_name": "Jungle Pocket",
+    "prefered_type_id": 0,
+    "prefered_type": "Speed",
+    "effects": [
+      {
+        "0lb": 15,
+        "1lb": 16,
+        "2lb": 17,
+        "3lb": 18,
+        "mlb": 20,
+        "type": 1,
+        "type_name": "Friendship Bonus"
+      },
+      {
+        "0lb": -1,
+        "1lb": -1,
+        "2lb": -1,
+        "3lb": -1,
+        "mlb": 1,
+        "type": 5,
+        "type_name": "Power Bonus"
+      },
+      {
+        "0lb": 15,
+        "1lb": 16,
+        "2lb": 18,
+        "3lb": 20,
+        "mlb": 20,
+        "type": 14,
+        "type_name": "Initial Friendship Gauge"
+      },
+      {
+        "0lb": 1,
+        "1lb": 2,
+        "2lb": 3,
+        "3lb": 5,
+        "mlb": 5,
+        "type": 15,
+        "type_name": "Race Bonus"
+      },
+      {
+        "0lb": 5,
+        "1lb": 6,
+        "2lb": 8,
+        "3lb": 10,
+        "mlb": 10,
+        "type": 16,
+        "type_name": "Fan Bonus"
+      },
+      {
+        "0lb": 1,
+        "1lb": 1,
+        "2lb": 1,
+        "3lb": 2,
+        "mlb": 2,
+        "type": 17,
+        "type_name": "Hint Levels"
+      },
+      {
+        "0lb": 20,
+        "1lb": 23,
+        "2lb": 26,
+        "3lb": 30,
+        "mlb": 30,
+        "type": 18,
+        "type_name": "Hint Frequency"
+      },
+      {
+        "0lb": 20,
+        "1lb": 25,
+        "2lb": 30,
+        "3lb": 35,
+        "mlb": 35,
+        "type": 19,
+        "type_name": "Specialty Priority"
+      }
+    ],
+    "hints_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 201392,
+        "skill_data": {
+          "id": 201392,
+          "rarity": 1,
+          "group_id": 20139,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==3&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Late Surger Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Late Surger)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201462,
+        "skill_data": {
+          "id": 201462,
+          "rarity": 1,
+          "group_id": 20146,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==4&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "End Closer Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (End Closer)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202022,
+        "skill_data": {
+          "id": 202022,
+          "rarity": 1,
+          "group_id": 20202,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==4&phase_random==1&order_rate>=50",
+          "skill_time_active": 40000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 500,
+          "skill_name": "Early Start",
+          "skill_desc": "Very slightly increase velocity for a medium duration when positioned toward the back mid-race. (End Closer)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202082,
+        "skill_data": {
+          "id": 202082,
+          "rarity": 1,
+          "group_id": 20208,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&phase_firsthalf_random==2&order_rate>=40",
+          "skill_time_active": 18000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Take the Chance",
+          "skill_desc": "Slightly increase acceleration when positioned midpack or further back in the early part of late-race. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202122,
+        "skill_data": {
+          "id": 202122,
+          "rarity": 1,
+          "group_id": 20212,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==3&distance_rate_after_random==50&order_rate>=30&order_rate<=80",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Fearless",
+          "skill_desc": "When positioned in the midpack during the second half of the race, slightly increase velocity and very minimally increase acceleration. (Late Surger)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202452,
+        "skill_data": {
+          "id": 202452,
+          "rarity": 1,
+          "group_id": 20245,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==3&is_finalcorner==1&corner==0&order>=2&distance_diff_top<=10",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 2500,
+          "skill_name": "Pedal to the Metal",
+          "skill_desc": "Moderately increase velocity when positioned 2nd or further back within 4 lengths of the lead on the final straight. (Late Surger)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202492,
+        "skill_data": {
+          "id": 202492,
+          "rarity": 1,
+          "group_id": 20249,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "running_style==4&phase_firsthalf_random==2",
+          "skill_time_active": 12000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Sharp Steps",
+          "skill_desc": "Slightly increase acceleration in the early part of late-race if the skill user stayed toward the back without rushing until the start of late-race. (End Closer)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "stat_hint",
+        "stats": [
+          {
+            "stat_id": "Stamina",
+            "value": 6
+          },
+          {
+            "stat_id": "Guts",
+            "value": 2
+          }
+        ]
+      }
+    ],
+    "hints_event_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 202422,
+        "skill_data": {
+          "id": 202422,
+          "rarity": 1,
+          "group_id": 20242,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "distance_type==4&running_style==3&is_lastspurt==1&order_rate>=40",
+          "skill_time_active": 15000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Scramble",
+          "skill_desc": "Moderately expend endurance to slightly increase acceleration when positioned midpack or further back in the last spurt. (Late, Long)"
+        },
+        "hint_level": 1
+      }
+    ],
+    "all_events": {
+      "dates": [],
+      "chain_events": [],
+      "random_events": [
+        {
+          "name": "Tokyo Hell-Raiser",
+          "choices": [
+            {
+              "option": "パワフルな一喝に助けられたよ",
+              "rewards": [
+                {
+                  "type": "Power",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1094
+                }
+              ]
+            },
+            {
+              "option": "最恐最速軍団『L/Roars』……？",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "-10"
+                },
+                {
+                  "type": "Speed",
+                  "value": "+15"
+                },
+                {
+                  "type": "Stamina",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1094
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Just Like Magic",
+          "choices": [
+            {
+              "option": "失敗しても継続するのが大事だよ",
+              "rewards": [
+                {
+                  "type": "Stamina",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1094
+                }
+              ]
+            },
+            {
+              "option": "お手本の技を見て覚えよう！",
+              "rewards": [
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 202422
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1094
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "special_events": []
+    }
+  },
+  {
+    "id": 10091,
+    "chara_id_card": 1104,
+    "rarity": 1,
+    "effect_table_id": 10091,
+    "unique_effect_id": null,
+    "command_id": 101,
+    "skill_set_id": 9081104,
+    "support_card_type": 1,
+    "card_chara_name": "Katsuragi Ace",
+    "prefered_type_id": 0,
+    "prefered_type": "Speed",
+    "effects": [
+      {
+        "0lb": 10,
+        "1lb": 11,
+        "2lb": 13,
+        "3lb": 15,
+        "mlb": 15,
+        "type": 1,
+        "type_name": "Friendship Bonus"
+      },
+      {
+        "0lb": 15,
+        "1lb": 16,
+        "2lb": 18,
+        "3lb": 20,
+        "mlb": 20,
+        "type": 14,
+        "type_name": "Initial Friendship Gauge"
+      },
+      {
+        "0lb": 1,
+        "1lb": 2,
+        "2lb": 3,
+        "3lb": 5,
+        "mlb": 5,
+        "type": 15,
+        "type_name": "Race Bonus"
+      },
+      {
+        "0lb": 5,
+        "1lb": 6,
+        "2lb": 8,
+        "3lb": 10,
+        "mlb": 10,
+        "type": 16,
+        "type_name": "Fan Bonus"
+      },
+      {
+        "0lb": 1,
+        "1lb": 1,
+        "2lb": 1,
+        "3lb": 2,
+        "mlb": 2,
+        "type": 17,
+        "type_name": "Hint Levels"
+      },
+      {
+        "0lb": 20,
+        "1lb": 23,
+        "2lb": 26,
+        "3lb": 30,
+        "mlb": 30,
+        "type": 18,
+        "type_name": "Hint Frequency"
+      },
+      {
+        "0lb": 20,
+        "1lb": 25,
+        "2lb": 30,
+        "3lb": 35,
+        "mlb": 35,
+        "type": 19,
+        "type_name": "Specialty Priority"
+      },
+      {
+        "0lb": -1,
+        "1lb": -1,
+        "2lb": -1,
+        "3lb": -1,
+        "mlb": 1,
+        "type": 30,
+        "type_name": "Skill Point Bonus"
+      }
+    ],
+    "hints_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 200032,
+        "skill_data": {
+          "id": 200032,
+          "rarity": 1,
+          "group_id": 20003,
+          "icon_id": 10021,
+          "grade_value": 129,
+          "condition_1": "track_id==10006",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 2,
+          "ability_value": 400000,
+          "skill_name": "Tokyo Racecourse ○",
+          "skill_desc": "Moderately increase performance at Tokyo Racecourse."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200542,
+        "skill_data": {
+          "id": 200542,
+          "rarity": 1,
+          "group_id": 20054,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==1&phase_random==1&order_rate<=50",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Fast-Paced",
+          "skill_desc": "Slightly increase ability to go to the front mid-race. (Front Runner)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200732,
+        "skill_data": {
+          "id": 200732,
+          "rarity": 1,
+          "group_id": 20073,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&is_finalcorner==1&overtake_target_time>=2",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Steadfast",
+          "skill_desc": "Slightly increase velocity and very minimally increase acceleration when pressured on the final corner or later. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201102,
+        "skill_data": {
+          "id": 201102,
+          "rarity": 1,
+          "group_id": 20110,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&straight_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Medium Straightaways ○",
+          "skill_desc": "Slightly increase velocity on a straight. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201252,
+        "skill_data": {
+          "id": 201252,
+          "rarity": 1,
+          "group_id": 20125,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==1&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Front Runner Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Front Runner)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201272,
+        "skill_data": {
+          "id": 201272,
+          "rarity": 1,
+          "group_id": 20127,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==1&phase<=1&change_order_onetime>0&accumulatetime>=5@running_style==1&phase<=1&blocked_side_continuetime>=2&accumulatetime>=5",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Leader's Pride",
+          "skill_desc": "Slightly increase ability to pass or challenge another runner early-race or mid-race. (Front Runner)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202412,
+        "skill_data": {
+          "id": 202412,
+          "rarity": 1,
+          "group_id": 20241,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==2&order>=2&distance_diff_top<=5&distance_rate>=60&phase==1",
+          "skill_time_active": 40000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 500,
+          "skill_name": "Aspire",
+          "skill_desc": "Very slightly increase velocity for a medium duration when positioned 2nd or later and within 2 lengths of the lead just before late-race. (Pace Chaser)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202432,
+        "skill_data": {
+          "id": 202432,
+          "rarity": 1,
+          "group_id": 20243,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&running_style==2&phase_laterhalf_random==1&distance_diff_top<=10",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 500,
+          "skill_name": "Steady Gait",
+          "skill_desc": "Very slightly increase velocity and acceleration upon approaching late-race when leading or within 4 lengths of the lead. (Pace, Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202462,
+        "skill_data": {
+          "id": 202462,
+          "rarity": 1,
+          "group_id": 20246,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==1&is_finalcorner==1&corner==0&order==1&bashin_diff_behind<=1",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 2500,
+          "skill_name": "Firm Resolve",
+          "skill_desc": "Moderately increase velocity when leading on the final straight and there's another runner within 1 length behind. (Front Runner)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "stat_hint",
+        "stats": [
+          {
+            "stat_id": "Stamina",
+            "value": 6
+          },
+          {
+            "stat_id": "Guts",
+            "value": 2
+          }
+        ]
+      }
+    ],
+    "hints_event_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 201601,
+        "skill_data": {
+          "id": 201601,
+          "rarity": 1,
+          "group_id": 20160,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "activate_count_start>=3",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Groundwork",
+          "skill_desc": "Slightly increase acceleration after activating many skills early-race."
+        },
+        "hint_level": 1
+      }
+    ],
+    "all_events": {
+      "dates": [],
+      "chain_events": [],
+      "random_events": [
+        {
+          "name": "Ace vs. Speech",
+          "choices": [
+            {
+              "option": "すごいな！手を加えれば更によくなるよ！",
+              "rewards": [
+                {
+                  "type": "Mood",
+                  "value": "+2"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1104
+                }
+              ]
+            },
+            {
+              "option": "（根気強く最後まで聞いてみよう）",
+              "rewards": [
+                {
+                  "type": "Guts",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1104
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ace vs. Bellyacher",
+          "choices": [
+            {
+              "option": "おかげで落ち着いて食べられる！",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1104
+                }
+              ]
+            },
+            {
+              "option": "助かったよ……固まって動けなかったから",
+              "rewards": [
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 201601
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1104
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "special_events": []
+    }
+  },
+  {
+    "id": 20056,
+    "chara_id_card": 1094,
+    "rarity": 2,
+    "effect_table_id": 20056,
+    "unique_effect_id": 20056,
+    "command_id": 101,
+    "skill_set_id": 9081094,
+    "support_card_type": 1,
+    "card_chara_name": "Jungle Pocket",
+    "prefered_type_id": 0,
+    "prefered_type": "Speed",
+    "effects": [
+      {
+        "0lb": 32.0,
+        "1lb": 33.1,
+        "2lb": 34.2,
+        "3lb": 35.3,
+        "mlb": 37.5,
+        "type": 1,
+        "type_name": "Friendship Bonus"
+      },
+      {
+        "0lb": -1,
+        "1lb": 10,
+        "2lb": 15,
+        "3lb": 20,
+        "mlb": 20,
+        "type": 2,
+        "type_name": "Mood Effect"
+      },
+      {
+        "0lb": -1,
+        "1lb": -1,
+        "2lb": -1,
+        "3lb": -1,
+        "mlb": 1,
+        "type": 5,
+        "type_name": "Power Bonus"
+      },
+      {
+        "0lb": 25,
+        "1lb": 26,
+        "2lb": 27,
+        "3lb": 28,
+        "mlb": 30,
+        "type": 14,
+        "type_name": "Initial Friendship Gauge"
+      },
+      {
+        "0lb": 1,
+        "1lb": 2,
+        "2lb": 3,
+        "3lb": 5,
+        "mlb": 5,
+        "type": 15,
+        "type_name": "Race Bonus"
+      },
+      {
+        "0lb": 5,
+        "1lb": 6,
+        "2lb": 8,
+        "3lb": 10,
+        "mlb": 10,
+        "type": 16,
+        "type_name": "Fan Bonus"
+      },
+      {
+        "0lb": 1,
+        "1lb": 1,
+        "2lb": 1,
+        "3lb": 2,
+        "mlb": 2,
+        "type": 17,
+        "type_name": "Hint Levels"
+      },
+      {
+        "0lb": 20,
+        "1lb": 23,
+        "2lb": 26,
+        "3lb": 30,
+        "mlb": 30,
+        "type": 18,
+        "type_name": "Hint Frequency"
+      },
+      {
+        "0lb": 20,
+        "1lb": 25,
+        "2lb": 30,
+        "3lb": 35,
+        "mlb": 35,
+        "type": 19,
+        "type_name": "Specialty Priority"
+      }
+    ],
+    "hints_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 201392,
+        "skill_data": {
+          "id": 201392,
+          "rarity": 1,
+          "group_id": 20139,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==3&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Late Surger Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Late Surger)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201462,
+        "skill_data": {
+          "id": 201462,
+          "rarity": 1,
+          "group_id": 20146,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==4&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "End Closer Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (End Closer)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202022,
+        "skill_data": {
+          "id": 202022,
+          "rarity": 1,
+          "group_id": 20202,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==4&phase_random==1&order_rate>=50",
+          "skill_time_active": 40000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 500,
+          "skill_name": "Early Start",
+          "skill_desc": "Very slightly increase velocity for a medium duration when positioned toward the back mid-race. (End Closer)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202082,
+        "skill_data": {
+          "id": 202082,
+          "rarity": 1,
+          "group_id": 20208,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&phase_firsthalf_random==2&order_rate>=40",
+          "skill_time_active": 18000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Take the Chance",
+          "skill_desc": "Slightly increase acceleration when positioned midpack or further back in the early part of late-race. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202122,
+        "skill_data": {
+          "id": 202122,
+          "rarity": 1,
+          "group_id": 20212,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==3&distance_rate_after_random==50&order_rate>=30&order_rate<=80",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Fearless",
+          "skill_desc": "When positioned in the midpack during the second half of the race, slightly increase velocity and very minimally increase acceleration. (Late Surger)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202452,
+        "skill_data": {
+          "id": 202452,
+          "rarity": 1,
+          "group_id": 20245,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==3&is_finalcorner==1&corner==0&order>=2&distance_diff_top<=10",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 2500,
+          "skill_name": "Pedal to the Metal",
+          "skill_desc": "Moderately increase velocity when positioned 2nd or further back within 4 lengths of the lead on the final straight. (Late Surger)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202492,
+        "skill_data": {
+          "id": 202492,
+          "rarity": 1,
+          "group_id": 20249,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "running_style==4&phase_firsthalf_random==2",
+          "skill_time_active": 12000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Sharp Steps",
+          "skill_desc": "Slightly increase acceleration in the early part of late-race if the skill user stayed toward the back without rushing until the start of late-race. (End Closer)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "stat_hint",
+        "stats": [
+          {
+            "stat_id": "Stamina",
+            "value": 6
+          },
+          {
+            "stat_id": "Guts",
+            "value": 2
+          }
+        ]
+      }
+    ],
+    "hints_event_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 202102,
+        "skill_data": {
+          "id": 202102,
+          "rarity": 1,
+          "group_id": 20210,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&phase_random==1&order_rate>=50",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Eager",
+          "skill_desc": "When positioned toward the back mid-race, slightly increase velocity. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200642,
+        "skill_data": {
+          "id": 200642,
+          "rarity": 1,
+          "group_id": 20064,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "running_style==4&is_lastspurt==1&corner==0",
+          "skill_time_active": 9000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Straightaway Spurt",
+          "skill_desc": "Slightly increase acceleration on a straight in the last spurt. (End Closer)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202422,
+        "skill_data": {
+          "id": 202422,
+          "rarity": 1,
+          "group_id": 20242,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "distance_type==4&running_style==3&is_lastspurt==1&order_rate>=40",
+          "skill_time_active": 15000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Scramble",
+          "skill_desc": "Moderately expend endurance to slightly increase acceleration when positioned midpack or further back in the last spurt. (Late, Long)"
+        },
+        "hint_level": 1
+      }
+    ],
+    "unique_effects": [
+      {
+        "level_unlocked": "0lb",
+        "effects": [
+          {
+            "type": 1,
+            "type_name": "Friendship Bonus",
+            "value": 10,
+            "value_1": 0,
+            "value_2": 0,
+            "value_3": 0,
+            "value_4": 0
+          },
+          {
+            "type": 30,
+            "type_name": "Skill Point Bonus",
+            "value": 1,
+            "value_1": 0,
+            "value_2": 0,
+            "value_3": 0,
+            "value_4": 0
+          }
+        ]
+      }
+    ],
+    "all_events": {
+      "dates": [],
+      "chain_events": [
+        {
+          "name": "Spirited Racing",
+          "choices": [
+            {
+              "option": "",
+              "rewards": [
+                {
+                  "type": "Speed",
+                  "value": "+7"
+                },
+                {
+                  "type": "Power",
+                  "value": "+7"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+2",
+                  "detail": 202102
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1094
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "To Chase and Be Chased",
+          "choices": [
+            {
+              "option": "逆にタキオンを観察しちゃうのはどう？",
+              "rewards": [
+                {
+                  "type": "Speed",
+                  "value": "+15"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+3",
+                  "detail": 200642
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1094
+                },
+                {
+                  "type": "di",
+                  "value": null
+                },
+                {
+                  "type": "Speed",
+                  "value": "+10"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 200642
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1094
+                }
+              ]
+            },
+            {
+              "option": "もう、気にせず過ごそう",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "+20"
+                },
+                {
+                  "type": "Mood",
+                  "value": "+1"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1094
+                },
+                {
+                  "type": "he",
+                  "value": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "random_events": [
+        {
+          "name": "Tokyo Hell-Raiser",
+          "choices": [
+            {
+              "option": "パワフルな一喝に助けられたよ",
+              "rewards": [
+                {
+                  "type": "Power",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1094
+                }
+              ]
+            },
+            {
+              "option": "最恐最速軍団『L/Roars』……？",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "-10"
+                },
+                {
+                  "type": "Speed",
+                  "value": "+15"
+                },
+                {
+                  "type": "Stamina",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1094
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Just Like Magic",
+          "choices": [
+            {
+              "option": "失敗しても継続するのが大事だよ",
+              "rewards": [
+                {
+                  "type": "Stamina",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1094
+                }
+              ]
+            },
+            {
+              "option": "お手本の技を見て覚えよう！",
+              "rewards": [
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 202422
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1094
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "special_events": []
+    }
+  },
+  {
+    "id": 20057,
+    "chara_id_card": 1059,
+    "rarity": 2,
+    "effect_table_id": 20057,
+    "unique_effect_id": 20057,
+    "command_id": 103,
+    "skill_set_id": 9081059,
+    "support_card_type": 1,
+    "card_chara_name": "Mejiro Dober",
+    "prefered_type_id": 3,
+    "prefered_type": "Guts",
+    "effects": [
+      {
+        "0lb": 20,
+        "1lb": 21,
+        "2lb": 22,
+        "3lb": 23,
+        "mlb": 25,
+        "type": 1,
+        "type_name": "Friendship Bonus"
+      },
+      {
+        "0lb": 30,
+        "1lb": 32,
+        "2lb": 35,
+        "3lb": 37,
+        "mlb": 40,
+        "type": 2,
+        "type_name": "Mood Effect"
+      },
+      {
+        "0lb": -1,
+        "1lb": -1,
+        "2lb": -1,
+        "3lb": -1,
+        "mlb": 1,
+        "type": 6,
+        "type_name": "Guts Bonus"
+      },
+      {
+        "0lb": -1,
+        "1lb": 6.05,
+        "2lb": 8.15,
+        "3lb": 10.25,
+        "mlb": 10.25,
+        "type": 8,
+        "type_name": "Training Effectiveness"
+      },
+      {
+        "0lb": 15,
+        "1lb": 16,
+        "2lb": 18,
+        "3lb": 20,
+        "mlb": 20,
+        "type": 12,
+        "type_name": "Initial Guts"
+      },
+      {
+        "0lb": 20,
+        "1lb": 21,
+        "2lb": 22,
+        "3lb": 23,
+        "mlb": 25,
+        "type": 14,
+        "type_name": "Initial Friendship Gauge"
+      },
+      {
+        "0lb": 2,
+        "1lb": 2,
+        "2lb": 2,
+        "3lb": 2,
+        "mlb": 3,
+        "type": 17,
+        "type_name": "Hint Levels"
+      },
+      {
+        "0lb": 40,
+        "1lb": 42,
+        "2lb": 45,
+        "3lb": 47,
+        "mlb": 50,
+        "type": 18,
+        "type_name": "Hint Frequency"
+      },
+      {
+        "0lb": 20,
+        "1lb": 25,
+        "2lb": 30,
+        "3lb": 35,
+        "mlb": 35,
+        "type": 19,
+        "type_name": "Specialty Priority"
+      }
+    ],
+    "hints_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 200012,
+        "skill_data": {
+          "id": 200012,
+          "rarity": 1,
+          "group_id": 20001,
+          "icon_id": 10011,
+          "grade_value": 129,
+          "condition_1": "rotation==1",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 1,
+          "ability_value": 400000,
+          "skill_name": "Right-Handed ○",
+          "skill_desc": "Moderately increase performance on right-handed tracks."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200142,
+        "skill_data": {
+          "id": 200142,
+          "rarity": 1,
+          "group_id": 20014,
+          "icon_id": 10021,
+          "grade_value": 129,
+          "condition_1": "is_basis_distance==0",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 2,
+          "ability_value": 400000,
+          "skill_name": "Non-Standard Distance ○",
+          "skill_desc": "Moderately increase performance over non-standard distances (non-multiples of 400m)."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201112,
+        "skill_data": {
+          "id": 201112,
+          "rarity": 1,
+          "group_id": 20111,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Medium Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201132,
+        "skill_data": {
+          "id": 201132,
+          "rarity": 1,
+          "group_id": 20113,
+          "icon_id": 20051,
+          "grade_value": 174,
+          "condition_1": "distance_type==3&phase_random==1",
+          "skill_time_active": 40000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 28,
+          "ability_value": 250,
+          "skill_name": "Thunderbolt Step",
+          "skill_desc": "Moderately avoid becoming surrounded for a medium duration mid-race. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201152,
+        "skill_data": {
+          "id": 201152,
+          "rarity": 1,
+          "group_id": 20115,
+          "icon_id": 30011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&phase_random==2&order_rate>50",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 21,
+          "ability_value": -1500,
+          "skill_name": "Tether",
+          "skill_desc": "Slightly decrease velocity of runners ahead when positioned toward the back late-race. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202082,
+        "skill_data": {
+          "id": 202082,
+          "rarity": 1,
+          "group_id": 20208,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&phase_firsthalf_random==2&order_rate>=40",
+          "skill_time_active": 18000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Take the Chance",
+          "skill_desc": "Slightly increase acceleration when positioned midpack or further back in the early part of late-race. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "stat_hint",
+        "stats": [
+          {
+            "stat_id": "Stamina",
+            "value": 1
+          },
+          {
+            "stat_id": "Guts",
+            "value": 1
+          },
+          {
+            "stat_id": "Intelligence",
+            "value": 6
+          }
+        ]
+      }
+    ],
+    "hints_event_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 200062,
+        "skill_data": {
+          "id": 200062,
+          "rarity": 1,
+          "group_id": 20006,
+          "icon_id": 10021,
+          "grade_value": 129,
+          "condition_1": "track_id==10008",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 2,
+          "ability_value": 400000,
+          "skill_name": "Kyoto Racecourse ○",
+          "skill_desc": "Moderately increase performance at Kyoto Racecourse."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201072,
+        "skill_data": {
+          "id": 201072,
+          "rarity": 1,
+          "group_id": 20107,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==2&is_overtake==1&accumulatetime>=5",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Unyielding Spirit",
+          "skill_desc": "Slightly increase passing ability. (Mile)"
+        },
+        "hint_level": 1
+      }
+    ],
+    "unique_effects": [
+      {
+        "level_unlocked": "0lb",
+        "effects": [
+          {
+            "type": 8,
+            "type_name": "Training Effectiveness",
+            "value": 5,
+            "value_1": 0,
+            "value_2": 0,
+            "value_3": 0,
+            "value_4": 0
+          },
+          {
+            "type": 15,
+            "type_name": "Race Bonus",
+            "value": 5,
+            "value_1": 0,
+            "value_2": 0,
+            "value_3": 0,
+            "value_4": 0
+          }
+        ]
+      }
+    ],
+    "all_events": {
+      "dates": [],
+      "chain_events": [
+        {
+          "name": "A Reliable Upperclassman",
+          "choices": [
+            {
+              "option": "絵を入れるとわかりやすいと思う！",
+              "rewards": [
+                {
+                  "type": "Guts",
+                  "value": "+15"
+                },
+                {
+                  "type": "Potential",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1059
+                }
+              ]
+            },
+            {
+              "option": "口頭で解説してみては？",
+              "rewards": [
+                {
+                  "type": "se",
+                  "value": null,
+                  "detail": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Together With Dober",
+          "choices": [
+            {
+              "option": "",
+              "rewards": [
+                {
+                  "type": "Potential",
+                  "value": "+30"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+2",
+                  "detail": 200062
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1059
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "random_events": [
+        {
+          "name": "Give It a Try",
+          "choices": [
+            {
+              "option": "体を鍛えて自信をつけよう！",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1059
+                }
+              ]
+            },
+            {
+              "option": "鏡の前で笑顔の練習！",
+              "rewards": [
+                {
+                  "type": "Mood",
+                  "value": "+1"
+                },
+                {
+                  "type": "Potential",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1059
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hope She'll Like It...",
+          "choices": [
+            {
+              "option": "別のプレゼントを探してみたら？",
+              "rewards": [
+                {
+                  "type": "Potential",
+                  "value": "+45"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1059
+                }
+              ]
+            },
+            {
+              "option": "覚悟を決めて、突っ込もう！",
+              "rewards": [
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 201072
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1059
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "special_events": []
+    }
+  },
+  {
+    "id": 20058,
+    "chara_id_card": 1017,
+    "rarity": 2,
+    "effect_table_id": 20058,
+    "unique_effect_id": 20058,
+    "command_id": 105,
+    "skill_set_id": 9081017,
+    "support_card_type": 1,
+    "card_chara_name": "Symboli Rudolf",
+    "prefered_type_id": 1,
+    "prefered_type": "Stamina",
+    "effects": [
+      {
+        "0lb": 26.5,
+        "1lb": 27.6,
+        "2lb": 29.8,
+        "3lb": 32.0,
+        "mlb": 32.0,
+        "type": 1,
+        "type_name": "Friendship Bonus"
+      },
+      {
+        "0lb": 5,
+        "1lb": 5,
+        "2lb": 5,
+        "3lb": 5,
+        "mlb": 5,
+        "type": 8,
+        "type_name": "Training Effectiveness"
+      },
+      {
+        "0lb": 25,
+        "1lb": 26,
+        "2lb": 27,
+        "3lb": 28,
+        "mlb": 30,
+        "type": 10,
+        "type_name": "Initial Stamina"
+      },
+      {
+        "0lb": 15,
+        "1lb": 16,
+        "2lb": 18,
+        "3lb": 20,
+        "mlb": 20,
+        "type": 14,
+        "type_name": "Initial Friendship Gauge"
+      },
+      {
+        "0lb": -1,
+        "1lb": 1,
+        "2lb": 3,
+        "3lb": 5,
+        "mlb": 5,
+        "type": 15,
+        "type_name": "Race Bonus"
+      },
+      {
+        "0lb": -1,
+        "1lb": 5,
+        "2lb": 7,
+        "3lb": 10,
+        "mlb": 10,
+        "type": 16,
+        "type_name": "Fan Bonus"
+      },
+      {
+        "0lb": 2,
+        "1lb": 2,
+        "2lb": 2,
+        "3lb": 2,
+        "mlb": 2,
+        "type": 17,
+        "type_name": "Hint Levels"
+      },
+      {
+        "0lb": 30,
+        "1lb": 32,
+        "2lb": 35,
+        "3lb": 37,
+        "mlb": 40,
+        "type": 18,
+        "type_name": "Hint Frequency"
+      },
+      {
+        "0lb": 50,
+        "1lb": 53,
+        "2lb": 57,
+        "3lb": 61,
+        "mlb": 65,
+        "type": 19,
+        "type_name": "Specialty Priority"
+      },
+      {
+        "0lb": -1,
+        "1lb": -1,
+        "2lb": -1,
+        "3lb": -1,
+        "mlb": 1,
+        "type": 30,
+        "type_name": "Skill Point Bonus"
+      }
+    ],
+    "hints_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 200831,
+        "skill_data": {
+          "id": 200831,
+          "rarity": 1,
+          "group_id": 20083,
+          "icon_id": 30051,
+          "grade_value": 217,
+          "condition_1": "running_style_count_nige_otherself>=1&phase_random==0&accumulatetime>=5",
+          "skill_time_active": 0,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 9,
+          "ability_value": -100,
+          "skill_name": "Subdued Front Runners",
+          "skill_desc": "Slightly increase fatigue for front runners early-race."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200861,
+        "skill_data": {
+          "id": 200861,
+          "rarity": 1,
+          "group_id": 20086,
+          "icon_id": 30051,
+          "grade_value": 217,
+          "condition_1": "running_style_count_senko_otherself>=1&phase_random==0&accumulatetime>=5",
+          "skill_time_active": 0,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 9,
+          "ability_value": -100,
+          "skill_name": "Subdued Pace Chasers",
+          "skill_desc": "Slightly increase fatigue for pace chasers early-race."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200891,
+        "skill_data": {
+          "id": 200891,
+          "rarity": 1,
+          "group_id": 20089,
+          "icon_id": 30051,
+          "grade_value": 217,
+          "condition_1": "running_style_count_sashi_otherself>=1&phase_random==0&accumulatetime>=5",
+          "skill_time_active": 0,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 9,
+          "ability_value": -100,
+          "skill_name": "Subdued Late Surgers",
+          "skill_desc": "Slightly increase fatigue for late surgers early-race."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200921,
+        "skill_data": {
+          "id": 200921,
+          "rarity": 1,
+          "group_id": 20092,
+          "icon_id": 30051,
+          "grade_value": 217,
+          "condition_1": "running_style_count_oikomi_otherself>=1&phase_random==0&accumulatetime>=5",
+          "skill_time_active": 0,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 9,
+          "ability_value": -100,
+          "skill_name": "Subdued End Closers",
+          "skill_desc": "Slightly increase fatigue for end closers early-race."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201172,
+        "skill_data": {
+          "id": 201172,
+          "rarity": 1,
+          "group_id": 20117,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==4&straight_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Long Straightaways ○",
+          "skill_desc": "Slightly increase velocity on a straight. (Long)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201182,
+        "skill_data": {
+          "id": 201182,
+          "rarity": 1,
+          "group_id": 20118,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==4&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Long Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Long)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202012,
+        "skill_data": {
+          "id": 202012,
+          "rarity": 1,
+          "group_id": 20201,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==4&phase_laterhalf_random==1&order_rate<=50",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Feature Act",
+          "skill_desc": "Slightly increase velocity when positioned toward the front upon approaching late-race. (Long)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202422,
+        "skill_data": {
+          "id": 202422,
+          "rarity": 1,
+          "group_id": 20242,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "distance_type==4&running_style==3&is_lastspurt==1&order_rate>=40",
+          "skill_time_active": 15000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Scramble",
+          "skill_desc": "Moderately expend endurance to slightly increase acceleration when positioned midpack or further back in the last spurt. (Late, Long)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "stat_hint",
+        "stats": [
+          {
+            "stat_id": "Power",
+            "value": 6
+          },
+          {
+            "stat_id": "Intelligence",
+            "value": 2
+          }
+        ]
+      }
+    ],
+    "hints_event_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 200352,
+        "skill_data": {
+          "id": 200352,
+          "rarity": 1,
+          "group_id": 20035,
+          "icon_id": 20021,
+          "grade_value": 217,
+          "condition_1": "corner_random==1@corner_random==2@corner_random==3@corner_random==4",
+          "skill_time_active": 0,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 9,
+          "ability_value": 150,
+          "skill_name": "Corner Recovery ○",
+          "skill_desc": "Slightly recover endurance on a corner with efficient turning."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200012,
+        "skill_data": {
+          "id": 200012,
+          "rarity": 1,
+          "group_id": 20001,
+          "icon_id": 10011,
+          "grade_value": 129,
+          "condition_1": "rotation==1",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 1,
+          "ability_value": 400000,
+          "skill_name": "Right-Handed ○",
+          "skill_desc": "Moderately increase performance on right-handed tracks."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200232,
+        "skill_data": {
+          "id": 200232,
+          "rarity": 1,
+          "group_id": 20023,
+          "icon_id": 10041,
+          "grade_value": 129,
+          "condition_1": "weather==3",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 4,
+          "ability_value": 400000,
+          "skill_name": "Rainy Days ○",
+          "skill_desc": "Moderately increase performance in rainy weather."
+        },
+        "hint_level": 1
+      }
+    ],
+    "unique_effects": [
+      {
+        "level_unlocked": "0lb",
+        "effects": [
+          {
+            "type": 1,
+            "type_name": "Friendship Bonus",
+            "value": 10,
+            "value_1": 0,
+            "value_2": 0,
+            "value_3": 0,
+            "value_4": 0
+          },
+          {
+            "type": 4,
+            "type_name": "Stamina Bonus",
+            "value": 1,
+            "value_1": 0,
+            "value_2": 0,
+            "value_3": 0,
+            "value_4": 0
+          }
+        ]
+      }
+    ],
+    "all_events": {
+      "dates": [],
+      "chain_events": [
+        {
+          "name": "Keeping with the Trends",
+          "choices": [
+            {
+              "option": "そうか、成功するといいな！",
+              "rewards": [
+                {
+                  "type": "Stamina",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1017
+                },
+                {
+                  "type": "brf",
+                  "value": null,
+                  "detail": 2
+                }
+              ]
+            },
+            {
+              "option": "一体何をするんだ？",
+              "rewards": [
+                {
+                  "type": "Intelligence",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1017
+                },
+                {
+                  "type": "brf",
+                  "value": null,
+                  "detail": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "The Emperor's Little Friend",
+          "choices": [
+            {
+              "option": "",
+              "rewards": [
+                {
+                  "type": "brp",
+                  "value": 1,
+                  "detail": 1
+                },
+                {
+                  "type": "Stamina",
+                  "value": "+20"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 200352
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1017
+                },
+                {
+                  "type": "nl",
+                  "value": null
+                },
+                {
+                  "type": "brp",
+                  "value": 2,
+                  "detail": 1
+                },
+                {
+                  "type": "Intelligence",
+                  "value": "+20"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 200012
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1017
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "random_events": [
+        {
+          "name": "The Emperor's Encouragement",
+          "choices": [
+            {
+              "option": "レースに向けて軽めのスピード練習中心",
+              "rewards": [
+                {
+                  "type": "Speed",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1017
+                }
+              ]
+            },
+            {
+              "option": "ハードな展開に備え、あえて重めの調整",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "-10"
+                },
+                {
+                  "type": "Potential",
+                  "value": "+30"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1017
+                }
+              ]
+            }
+          ],
+          "history": [
+            {
+              "period": "pre_first_anni",
+              "name": "The Emperor's Encouragement",
+              "choices": [
+                {
+                  "option": "レースに向けて軽めのスピード練習",
+                  "rewards": [
+                    {
+                      "type": "Speed",
+                      "value": "+10"
+                    }
+                  ]
+                },
+                {
+                  "option": "ハードな展開に備え、あえて重めの調整",
+                  "rewards": [
+                    {
+                      "type": "Energy",
+                      "value": "-10"
+                    },
+                    {
+                      "type": "Potential",
+                      "value": "+30"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "The Student Council President's Thoughtfulness",
+          "choices": [
+            {
+              "option": "ありがとう、おかげで雨の日も安心だ",
+              "rewards": [
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 200232
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1017
+                }
+              ]
+            },
+            {
+              "option": "お疲れ様。学園のために大変そうだ",
+              "rewards": [
+                {
+                  "type": "Stamina",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1017
+                }
+              ]
+            }
+          ],
+          "history": [
+            {
+              "period": "pre_first_anni",
+              "name": "The Student Council President's Thoughtfulness",
+              "choices": [
+                {
+                  "option": "ありがとう、おかげで雨の日も安心だ",
+                  "rewards": [
+                    {
+                      "type": "Skill Hint",
+                      "value": "+1",
+                      "detail": 200232
+                    }
+                  ]
+                },
+                {
+                  "option": "お疲れ様。学園のために大変そうだね",
+                  "rewards": [
+                    {
+                      "type": "Stamina",
+                      "value": "+15"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "special_events": []
+    }
+  },
+  {
+    "id": 20059,
+    "chara_id_card": 1032,
+    "rarity": 2,
+    "effect_table_id": 20059,
+    "unique_effect_id": 20059,
+    "command_id": 102,
+    "skill_set_id": 9081032,
+    "support_card_type": 1,
+    "card_chara_name": "Agnes Tachyon",
+    "prefered_type_id": 2,
+    "prefered_type": "Power",
+    "effects": [
+      {
+        "0lb": 25,
+        "1lb": 26,
+        "2lb": 27,
+        "3lb": 28,
+        "mlb": 30,
+        "type": 1,
+        "type_name": "Friendship Bonus"
+      },
+      {
+        "0lb": 25,
+        "1lb": 26,
+        "2lb": 27,
+        "3lb": 28,
+        "mlb": 30,
+        "type": 9,
+        "type_name": "Initial Speed"
+      },
+      {
+        "0lb": 25,
+        "1lb": 26,
+        "2lb": 27,
+        "3lb": 28,
+        "mlb": 30,
+        "type": 11,
+        "type_name": "Initial Power"
+      },
+      {
+        "0lb": 30,
+        "1lb": 31,
+        "2lb": 33,
+        "3lb": 35,
+        "mlb": 35,
+        "type": 14,
+        "type_name": "Initial Friendship Gauge"
+      },
+      {
+        "0lb": 1,
+        "1lb": 2,
+        "2lb": 3,
+        "3lb": 5,
+        "mlb": 5,
+        "type": 15,
+        "type_name": "Race Bonus"
+      },
+      {
+        "0lb": 5,
+        "1lb": 6,
+        "2lb": 8,
+        "3lb": 10,
+        "mlb": 10,
+        "type": 16,
+        "type_name": "Fan Bonus"
+      },
+      {
+        "0lb": -1,
+        "1lb": 1,
+        "2lb": 1,
+        "3lb": 2,
+        "mlb": 2,
+        "type": 17,
+        "type_name": "Hint Levels"
+      },
+      {
+        "0lb": -1,
+        "1lb": 20,
+        "2lb": 25,
+        "3lb": 30,
+        "mlb": 30,
+        "type": 18,
+        "type_name": "Hint Frequency"
+      },
+      {
+        "0lb": 20,
+        "1lb": 25,
+        "2lb": 30,
+        "3lb": 35,
+        "mlb": 35,
+        "type": 19,
+        "type_name": "Specialty Priority"
+      },
+      {
+        "0lb": -1,
+        "1lb": -1,
+        "2lb": -1,
+        "3lb": -1,
+        "mlb": 1,
+        "type": 30,
+        "type_name": "Skill Point Bonus"
+      }
+    ],
+    "hints_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 200012,
+        "skill_data": {
+          "id": 200012,
+          "rarity": 1,
+          "group_id": 20001,
+          "icon_id": 10011,
+          "grade_value": 129,
+          "condition_1": "rotation==1",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 1,
+          "ability_value": 400000,
+          "skill_name": "Right-Handed ○",
+          "skill_desc": "Moderately increase performance on right-handed tracks."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200042,
+        "skill_data": {
+          "id": 200042,
+          "rarity": 1,
+          "group_id": 20004,
+          "icon_id": 10021,
+          "grade_value": 129,
+          "condition_1": "track_id==10005",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 2,
+          "ability_value": 400000,
+          "skill_name": "Nakayama Racecourse ○",
+          "skill_desc": "Moderately increase performance at Nakayama Racecourse."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200722,
+        "skill_data": {
+          "id": 200722,
+          "rarity": 1,
+          "group_id": 20072,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&phase_random==1&order_rate<=50",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Up-Tempo",
+          "skill_desc": "Slightly increase positioning ability when positioned toward the front mid-race. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201102,
+        "skill_data": {
+          "id": 201102,
+          "rarity": 1,
+          "group_id": 20110,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&straight_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Medium Straightaways ○",
+          "skill_desc": "Slightly increase velocity on a straight. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201152,
+        "skill_data": {
+          "id": 201152,
+          "rarity": 1,
+          "group_id": 20115,
+          "icon_id": 30011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&phase_random==2&order_rate>50",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 21,
+          "ability_value": -1500,
+          "skill_name": "Tether",
+          "skill_desc": "Slightly decrease velocity of runners ahead when positioned toward the back late-race. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201532,
+        "skill_data": {
+          "id": 201532,
+          "rarity": 1,
+          "group_id": 20153,
+          "icon_id": 10051,
+          "grade_value": 174,
+          "condition_1": "running_style==2",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 5,
+          "ability_value": 400000,
+          "skill_name": "Pace Chaser Savvy ○",
+          "skill_desc": "Moderately increase ability to get into a good position. (Pace Chaser)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201902,
+        "skill_data": {
+          "id": 201902,
+          "rarity": 1,
+          "group_id": 20190,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "running_style==2&phase_firsthalf_random==2&order_rate<=50",
+          "skill_time_active": 18000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Head-On",
+          "skill_desc": "Slightly increase acceleration when positioned toward the front in the early part of late-race. (Pace Chaser)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202032,
+        "skill_data": {
+          "id": 202032,
+          "rarity": 1,
+          "group_id": 20203,
+          "icon_id": 20011,
+          "grade_value": 129,
+          "condition_1": "distance_rate_after_random==50",
+          "skill_time_active": 18000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 2500,
+          "skill_name": "Risky Business",
+          "skill_desc": "Moderately increase velocity in the second half of the race, but also greatly increase fatigue sometimes."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202372,
+        "skill_data": {
+          "id": 202372,
+          "rarity": 1,
+          "group_id": 20237,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "phase_random==1&running_style==2",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "On the Attack",
+          "skill_desc": "Slightly increase velocity mid-race. (Pace Chaser)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "stat_hint",
+        "stats": [
+          {
+            "stat_id": "Power",
+            "value": 2
+          },
+          {
+            "stat_id": "Guts",
+            "value": 6
+          }
+        ]
+      }
+    ],
+    "hints_event_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 202032,
+        "skill_data": {
+          "id": 202032,
+          "rarity": 1,
+          "group_id": 20203,
+          "icon_id": 20011,
+          "grade_value": 129,
+          "condition_1": "distance_rate_after_random==50",
+          "skill_time_active": 18000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 2500,
+          "skill_name": "Risky Business",
+          "skill_desc": "Moderately increase velocity in the second half of the race, but also greatly increase fatigue sometimes."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201542,
+        "skill_data": {
+          "id": 201542,
+          "rarity": 1,
+          "group_id": 20154,
+          "icon_id": 10051,
+          "grade_value": 174,
+          "condition_1": "running_style==3",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 5,
+          "ability_value": 400000,
+          "skill_name": "Late Surger Savvy ○",
+          "skill_desc": "Moderately increase ability to get into a good position. (Late Surger)"
+        },
+        "hint_level": 1
+      }
+    ],
+    "unique_effects": [
+      {
+        "level_unlocked": "0lb",
+        "effects": [
+          {
+            "type": 5,
+            "type_name": "Power Bonus",
+            "value": 1,
+            "value_1": 0,
+            "value_2": 0,
+            "value_3": 0,
+            "value_4": 0
+          },
+          {
+            "type": 14,
+            "type_name": "Initial Friendship Gauge",
+            "value": 15,
+            "value_1": 0,
+            "value_2": 0,
+            "value_3": 0,
+            "value_4": 0
+          }
+        ]
+      }
+    ],
+    "all_events": {
+      "dates": [],
+      "chain_events": [
+        {
+          "name": "Case Study: Does a Researcher Need Caretakers?",
+          "choices": [
+            {
+              "option": "",
+              "rewards": [
+                {
+                  "type": "Power",
+                  "value": "+10"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+3",
+                  "detail": 202032
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1032
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Conclusion: Sweet-Talking Tachyon",
+          "choices": [
+            {
+              "option": "ストレートな紅茶",
+              "rewards": [
+                {
+                  "type": "Speed",
+                  "value": "+40"
+                },
+                {
+                  "type": "Power",
+                  "value": "-15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1032
+                }
+              ]
+            },
+            {
+              "option": "渋い日本茶",
+              "rewards": [
+                {
+                  "type": "Speed",
+                  "value": "-15"
+                },
+                {
+                  "type": "Power",
+                  "value": "+40"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1032
+                }
+              ]
+            },
+            {
+              "option": "あえてクリームたっぷりソーダ",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "+10"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "random_events": [
+        {
+          "name": "The Correlation between Sleep and Efficiency",
+          "choices": [
+            {
+              "option": "パワフルなんだな",
+              "rewards": [
+                {
+                  "type": "Power",
+                  "value": "+5"
+                },
+                {
+                  "type": "Intelligence",
+                  "value": "+5"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1032
+                }
+              ]
+            },
+            {
+              "option": "難しい論文に取り組んでるんだな",
+              "rewards": [
+                {
+                  "type": "Intelligence",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1032
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Happenstance Introduced Through Intervention",
+          "choices": [
+            {
+              "option": "走法",
+              "rewards": [
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 201542
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1032
+                }
+              ]
+            },
+            {
+              "option": "判断力",
+              "rewards": [
+                {
+                  "type": "Intelligence",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1032
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "special_events": []
+    }
+  },
+  {
+    "id": 20060,
+    "chara_id_card": 1028,
+    "rarity": 2,
+    "effect_table_id": 20060,
+    "unique_effect_id": 20060,
+    "command_id": 102,
+    "skill_set_id": 9081028,
+    "support_card_type": 1,
+    "card_chara_name": "Hishi Akebono",
+    "prefered_type_id": 2,
+    "prefered_type": "Power",
+    "effects": [
+      {
+        "0lb": 15,
+        "1lb": 16,
+        "2lb": 18,
+        "3lb": 20,
+        "mlb": 20,
+        "type": 1,
+        "type_name": "Friendship Bonus"
+      },
+      {
+        "0lb": 40,
+        "1lb": 42,
+        "2lb": 45,
+        "3lb": 47,
+        "mlb": 50,
+        "type": 2,
+        "type_name": "Mood Effect"
+      },
+      {
+        "0lb": -1,
+        "1lb": -1,
+        "2lb": -1,
+        "3lb": -1,
+        "mlb": 1,
+        "type": 5,
+        "type_name": "Power Bonus"
+      },
+      {
+        "0lb": -1,
+        "1lb": 10,
+        "2lb": 15,
+        "3lb": 20,
+        "mlb": 20,
+        "type": 14,
+        "type_name": "Initial Friendship Gauge"
+      },
+      {
+        "0lb": 2,
+        "1lb": 2,
+        "2lb": 2,
+        "3lb": 2,
+        "mlb": 3,
+        "type": 17,
+        "type_name": "Hint Levels"
+      },
+      {
+        "0lb": 40,
+        "1lb": 42,
+        "2lb": 45,
+        "3lb": 47,
+        "mlb": 50,
+        "type": 18,
+        "type_name": "Hint Frequency"
+      },
+      {
+        "0lb": 35,
+        "1lb": 38,
+        "2lb": 42,
+        "3lb": 46,
+        "mlb": 50,
+        "type": 19,
+        "type_name": "Specialty Priority"
+      }
+    ],
+    "hints_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 200212,
+        "skill_data": {
+          "id": 200212,
+          "rarity": 1,
+          "group_id": 20021,
+          "icon_id": 10041,
+          "grade_value": 129,
+          "condition_1": "weather==1",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 4,
+          "ability_value": 400000,
+          "skill_name": "Sunny Days ○",
+          "skill_desc": "Moderately increase performance in sunny weather."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200342,
+        "skill_data": {
+          "id": 200342,
+          "rarity": 1,
+          "group_id": 20034,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 300000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Corner Acceleration ○",
+          "skill_desc": "Slightly increase acceleration on a corner with masterful turning."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200652,
+        "skill_data": {
+          "id": 200652,
+          "rarity": 1,
+          "group_id": 20065,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "distance_type==1&phase_random==2",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Sprinting Gear",
+          "skill_desc": "Slightly increase acceleration late-race. (Sprint)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200972,
+        "skill_data": {
+          "id": 200972,
+          "rarity": 1,
+          "group_id": 20097,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==1&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Sprint Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Sprint)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200992,
+        "skill_data": {
+          "id": 200992,
+          "rarity": 1,
+          "group_id": 20099,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "distance_type==1&phase_laterhalf_random==1&order>=2&order_rate<=50",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Countermeasure",
+          "skill_desc": "Slightly increase passing ability when positioned toward the front upon approaching late-race. (Sprint)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201002,
+        "skill_data": {
+          "id": 201002,
+          "rarity": 1,
+          "group_id": 20100,
+          "icon_id": 20051,
+          "grade_value": 174,
+          "condition_1": "distance_type==1&phase_random==1",
+          "skill_time_active": 40000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 28,
+          "ability_value": 250,
+          "skill_name": "Meticulous Measures",
+          "skill_desc": "Moderately prepare to make for the finish line for a medium duration mid-race. (Sprint)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202412,
+        "skill_data": {
+          "id": 202412,
+          "rarity": 1,
+          "group_id": 20241,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==2&order>=2&distance_diff_top<=5&distance_rate>=60&phase==1",
+          "skill_time_active": 40000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 500,
+          "skill_name": "Aspire",
+          "skill_desc": "Very slightly increase velocity for a medium duration when positioned 2nd or later and within 2 lengths of the lead just before late-race. (Pace Chaser)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "stat_hint",
+        "stats": [
+          {
+            "stat_id": "Power",
+            "value": 2
+          },
+          {
+            "stat_id": "Guts",
+            "value": 6
+          }
+        ]
+      }
+    ],
+    "hints_event_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 200962,
+        "skill_data": {
+          "id": 200962,
+          "rarity": 1,
+          "group_id": 20096,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==1&straight_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Sprint Straightaways ○",
+          "skill_desc": "Slightly increase velocity on a straight. (Sprint)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200652,
+        "skill_data": {
+          "id": 200652,
+          "rarity": 1,
+          "group_id": 20065,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "distance_type==1&phase_random==2",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Sprinting Gear",
+          "skill_desc": "Slightly increase acceleration late-race. (Sprint)"
+        },
+        "hint_level": 1
+      }
+    ],
+    "unique_effects": [
+      {
+        "level_unlocked": "0lb",
+        "effects": [
+          {
+            "type": 8,
+            "type_name": "Training Effectiveness",
+            "value": 5,
+            "value_1": 0,
+            "value_2": 0,
+            "value_3": 0,
+            "value_4": 0
+          },
+          {
+            "type": 30,
+            "type_name": "Skill Point Bonus",
+            "value": 1,
+            "value_1": 0,
+            "value_2": 0,
+            "value_3": 0,
+            "value_4": 0
+          }
+        ]
+      }
+    ],
+    "all_events": {
+      "dates": [],
+      "chain_events": [
+        {
+          "name": "Pro Wrestling Gets a New Fan",
+          "choices": [
+            {
+              "option": "",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "+10"
+                },
+                {
+                  "type": "Power",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1028
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Buono Gratitude",
+          "choices": [
+            {
+              "option": "SNSでお店を紹介！",
+              "rewards": [
+                {
+                  "type": "Power",
+                  "value": "+15"
+                },
+                {
+                  "type": "Guts",
+                  "value": "+10"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 200962
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1028
+                }
+              ]
+            },
+            {
+              "option": "チラシの内容を見直してみる？",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "+20"
+                },
+                {
+                  "type": "Potential",
+                  "value": "+20"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1028
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "random_events": [
+        {
+          "name": "Eat Up ♪",
+          "choices": [
+            {
+              "option": "少し休憩したら？",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1028
+                }
+              ]
+            },
+            {
+              "option": "ずいぶんと力を入れてついてるしな……",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "-5"
+                },
+                {
+                  "type": "Power",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1028
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Leave It to Me ♪",
+          "choices": [
+            {
+              "option": "整地車を押して移動させられる？",
+              "rewards": [
+                {
+                  "type": "Stamina",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1028
+                }
+              ]
+            },
+            {
+              "option": "コースを走って整地をお願い！",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "-15"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+2",
+                  "detail": 200652
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1028
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "special_events": []
+    }
+  },
+  {
+    "id": 30134,
+    "chara_id_card": 1086,
+    "rarity": 3,
+    "effect_table_id": 30134,
+    "unique_effect_id": 30134,
+    "command_id": 106,
+    "skill_set_id": 9081086,
+    "support_card_type": 1,
+    "card_chara_name": "Mejiro Ramonu",
+    "prefered_type_id": 4,
+    "prefered_type": "Intelligence",
+    "effects": [
+      {
+        "0lb": 25,
+        "1lb": 27,
+        "2lb": 30,
+        "3lb": 32,
+        "mlb": 35,
+        "type": 1,
+        "type_name": "Friendship Bonus"
+      },
+      {
+        "0lb": -1,
+        "1lb": -1,
+        "2lb": -1,
+        "3lb": 1,
+        "mlb": 2,
+        "type": 7,
+        "type_name": "Wit Bonus"
+      },
+      {
+        "0lb": 15,
+        "1lb": 16,
+        "2lb": 18,
+        "3lb": 20,
+        "mlb": 20,
+        "type": 14,
+        "type_name": "Initial Friendship Gauge"
+      },
+      {
+        "0lb": 1,
+        "1lb": 2,
+        "2lb": 3,
+        "3lb": 5,
+        "mlb": 5,
+        "type": 15,
+        "type_name": "Race Bonus"
+      },
+      {
+        "0lb": 5,
+        "1lb": 6,
+        "2lb": 8,
+        "3lb": 10,
+        "mlb": 10,
+        "type": 16,
+        "type_name": "Fan Bonus"
+      },
+      {
+        "0lb": 2,
+        "1lb": 2,
+        "2lb": 3,
+        "3lb": 3,
+        "mlb": 4,
+        "type": 17,
+        "type_name": "Hint Levels"
+      },
+      {
+        "0lb": 40,
+        "1lb": 45,
+        "2lb": 50,
+        "3lb": 55,
+        "mlb": 60,
+        "type": 18,
+        "type_name": "Hint Frequency"
+      },
+      {
+        "0lb": 35,
+        "1lb": 40,
+        "2lb": 45,
+        "3lb": 50,
+        "mlb": 50,
+        "type": 19,
+        "type_name": "Specialty Priority"
+      },
+      {
+        "0lb": -1,
+        "1lb": 1,
+        "2lb": 1,
+        "3lb": 1,
+        "mlb": 1,
+        "type": 30,
+        "type_name": "Skill Point Bonus"
+      },
+      {
+        "0lb": 3,
+        "1lb": 3,
+        "2lb": 4,
+        "3lb": 4,
+        "mlb": 5,
+        "type": 31,
+        "type_name": "Wit Friendship Recovery"
+      }
+    ],
+    "hints_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 200362,
+        "skill_data": {
+          "id": 200362,
+          "rarity": 1,
+          "group_id": 20036,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "straight_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 300000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Straightaway Adept",
+          "skill_desc": "Slightly increase velocity on a straight."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200432,
+        "skill_data": {
+          "id": 200432,
+          "rarity": 1,
+          "group_id": 20043,
+          "icon_id": 20061,
+          "grade_value": 129,
+          "condition_1": "always==1",
+          "skill_time_active": 0,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 10,
+          "ability_value": 9000,
+          "skill_name": "Focus",
+          "skill_desc": "Slightly decrease time lost to slow starts."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201032,
+        "skill_data": {
+          "id": 201032,
+          "rarity": 1,
+          "group_id": 20103,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==2&straight_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Mile Straightaways ○",
+          "skill_desc": "Slightly increase velocity on a straight. (Mile)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201042,
+        "skill_data": {
+          "id": 201042,
+          "rarity": 1,
+          "group_id": 20104,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==2&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Mile Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Mile)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201052,
+        "skill_data": {
+          "id": 201052,
+          "rarity": 1,
+          "group_id": 20105,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==2&phase_random==1&order_rate<=50",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Shifting Gears",
+          "skill_desc": "Slightly increase passing ability when positioned toward the front mid-race. (Mile)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201102,
+        "skill_data": {
+          "id": 201102,
+          "rarity": 1,
+          "group_id": 20110,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&straight_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Medium Straightaways ○",
+          "skill_desc": "Slightly increase velocity on a straight. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201702,
+        "skill_data": {
+          "id": 201702,
+          "rarity": 1,
+          "group_id": 20170,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&is_lastspurt==1&corner==0&order_rate>=20&order_rate<=60",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "All I've Got",
+          "skill_desc": "Slightly increase velocity when well-positioned on a straight in the last spurt. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202432,
+        "skill_data": {
+          "id": 202432,
+          "rarity": 1,
+          "group_id": 20243,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&running_style==2&phase_laterhalf_random==1&distance_diff_top<=10",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 500,
+          "skill_name": "Steady Gait",
+          "skill_desc": "Very slightly increase velocity and acceleration upon approaching late-race when leading or within 4 lengths of the lead. (Pace, Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202532,
+        "skill_data": {
+          "id": 202532,
+          "rarity": 1,
+          "group_id": 20253,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==2&phase_random==1@distance_type==3&phase_random==1",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Graceful Gait",
+          "skill_desc": "Slightly increase velocity mid-race. (Mile/Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "stat_hint",
+        "stats": [
+          {
+            "stat_id": "Unknown",
+            "value": 6
+          },
+          {
+            "stat_id": "Unknown",
+            "value": 5
+          }
+        ]
+      }
+    ],
+    "hints_event_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 201072,
+        "skill_data": {
+          "id": 201072,
+          "rarity": 1,
+          "group_id": 20107,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==2&is_overtake==1&accumulatetime>=5",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Unyielding Spirit",
+          "skill_desc": "Slightly increase passing ability. (Mile)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202092,
+        "skill_data": {
+          "id": 202092,
+          "rarity": 1,
+          "group_id": 20209,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&phase==1&order_rate<=80&order_rate>=30&blocked_side_continuetime>=2",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Fighting Spirit",
+          "skill_desc": "When engaged in a challenge midpack mid-race, very slightly recover endurance and slightly increase velocity. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202531,
+        "skill_data": {
+          "id": 202531,
+          "rarity": 2,
+          "group_id": 20253,
+          "icon_id": 20012,
+          "grade_value": 508,
+          "condition_1": "distance_type==2&phase_random==1@distance_type==3&phase_random==1",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 3500,
+          "skill_name": "Superb Gait",
+          "skill_desc": "Increase velocity mid-race. (Mile/Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201112,
+        "skill_data": {
+          "id": 201112,
+          "rarity": 1,
+          "group_id": 20111,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Medium Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Medium)"
+        },
+        "hint_level": 1
+      }
+    ],
+    "unique_effects": [
+      {
+        "level_unlocked": "0lb",
+        "effects": [
+          {
+            "type": 116,
+            "type_name": "Unknown Unique Effect (116)",
+            "value": 1,
+            "value_1": 8,
+            "value_2": 4,
+            "value_3": 5,
+            "value_4": 0
+          }
+        ]
+      }
+    ],
+    "all_events": {
+      "dates": [],
+      "chain_events": [
+        {
+          "name": "Eyes of Tanzanite",
+          "choices": [
+            {
+              "option": "絵の完成度に触れる",
+              "rewards": [
+                {
+                  "type": "Mood",
+                  "value": "+1"
+                },
+                {
+                  "type": "Energy",
+                  "value": "+15"
+                },
+                {
+                  "type": "Speed",
+                  "value": "+5"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            },
+            {
+              "option": "絵に込められた想いに触れる",
+              "rewards": [
+                {
+                  "type": "Potential",
+                  "value": "+30"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 201072
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 202092
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            },
+            {
+              "option": "直感だと答える",
+              "rewards": [
+                {
+                  "type": "Intelligence",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+15",
+                  "detail": 1086
+                },
+                {
+                  "type": "di",
+                  "value": null
+                },
+                {
+                  "type": "Intelligence",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Through the Crystalline Glass",
+          "choices": [
+            {
+              "option": "",
+              "rewards": [
+                {
+                  "type": "Speed",
+                  "value": "+5"
+                },
+                {
+                  "type": "Stamina",
+                  "value": "+5"
+                },
+                {
+                  "type": "Intelligence",
+                  "value": "+5"
+                },
+                {
+                  "type": "Potential",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Diamond-Adorned Turf",
+          "choices": [
+            {
+              "option": "",
+              "rewards": [
+                {
+                  "type": "Intelligence",
+                  "value": "+10"
+                },
+                {
+                  "type": "Speed",
+                  "value": "+7"
+                },
+                {
+                  "type": "Stamina",
+                  "value": "+7"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 202531
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "random_events": [
+        {
+          "name": "A Single Glance",
+          "choices": [
+            {
+              "option": "……よ、喜んで！！",
+              "rewards": [
+                {
+                  "type": "Mood",
+                  "value": "+1"
+                },
+                {
+                  "type": "Potential",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            },
+            {
+              "option": "……本、面白かった？",
+              "rewards": [
+                {
+                  "type": "Intelligence",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "To Best Serve",
+          "choices": [
+            {
+              "option": "スピードトレーニングに努める",
+              "rewards": [
+                {
+                  "type": "Speed",
+                  "value": "+10"
+                },
+                {
+                  "type": "Stamina",
+                  "value": "+5"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            },
+            {
+              "option": "コーナリングの技術を磨く",
+              "rewards": [
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 201112
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1086
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "special_events": []
+    }
+  },
+  {
+    "id": 30135,
+    "chara_id_card": 1104,
+    "rarity": 3,
+    "effect_table_id": 30135,
+    "unique_effect_id": 30135,
+    "command_id": 101,
+    "skill_set_id": 9081104,
+    "support_card_type": 1,
+    "card_chara_name": "Katsuragi Ace",
+    "prefered_type_id": 0,
+    "prefered_type": "Speed",
+    "effects": [
+      {
+        "0lb": 20,
+        "1lb": 21,
+        "2lb": 23,
+        "3lb": 25,
+        "mlb": 25,
+        "type": 1,
+        "type_name": "Friendship Bonus"
+      },
+      {
+        "0lb": -1,
+        "1lb": -1,
+        "2lb": -1,
+        "3lb": 15,
+        "mlb": 30,
+        "type": 2,
+        "type_name": "Mood Effect"
+      },
+      {
+        "0lb": 15,
+        "1lb": 16,
+        "2lb": 18,
+        "3lb": 20,
+        "mlb": 20,
+        "type": 14,
+        "type_name": "Initial Friendship Gauge"
+      },
+      {
+        "0lb": 1,
+        "1lb": 2,
+        "2lb": 3,
+        "3lb": 5,
+        "mlb": 5,
+        "type": 15,
+        "type_name": "Race Bonus"
+      },
+      {
+        "0lb": 5,
+        "1lb": 6,
+        "2lb": 8,
+        "3lb": 10,
+        "mlb": 10,
+        "type": 16,
+        "type_name": "Fan Bonus"
+      },
+      {
+        "0lb": 1,
+        "1lb": 1,
+        "2lb": 1,
+        "3lb": 1,
+        "mlb": 1,
+        "type": 17,
+        "type_name": "Hint Levels"
+      },
+      {
+        "0lb": 20,
+        "1lb": 20,
+        "2lb": 20,
+        "3lb": 20,
+        "mlb": 20,
+        "type": 18,
+        "type_name": "Hint Frequency"
+      },
+      {
+        "0lb": 20,
+        "1lb": 25,
+        "2lb": 30,
+        "3lb": 35,
+        "mlb": 35,
+        "type": 19,
+        "type_name": "Specialty Priority"
+      },
+      {
+        "0lb": -1,
+        "1lb": 1,
+        "2lb": 1,
+        "3lb": 1,
+        "mlb": 1,
+        "type": 30,
+        "type_name": "Skill Point Bonus"
+      }
+    ],
+    "hints_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 200032,
+        "skill_data": {
+          "id": 200032,
+          "rarity": 1,
+          "group_id": 20003,
+          "icon_id": 10021,
+          "grade_value": 129,
+          "condition_1": "track_id==10006",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 2,
+          "ability_value": 400000,
+          "skill_name": "Tokyo Racecourse ○",
+          "skill_desc": "Moderately increase performance at Tokyo Racecourse."
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200542,
+        "skill_data": {
+          "id": 200542,
+          "rarity": 1,
+          "group_id": 20054,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==1&phase_random==1&order_rate<=50",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Fast-Paced",
+          "skill_desc": "Slightly increase ability to go to the front mid-race. (Front Runner)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200732,
+        "skill_data": {
+          "id": 200732,
+          "rarity": 1,
+          "group_id": 20073,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&is_finalcorner==1&overtake_target_time>=2",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Steadfast",
+          "skill_desc": "Slightly increase velocity and very minimally increase acceleration when pressured on the final corner or later. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201102,
+        "skill_data": {
+          "id": 201102,
+          "rarity": 1,
+          "group_id": 20110,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&straight_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Medium Straightaways ○",
+          "skill_desc": "Slightly increase velocity on a straight. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201252,
+        "skill_data": {
+          "id": 201252,
+          "rarity": 1,
+          "group_id": 20125,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==1&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Front Runner Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Front Runner)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201272,
+        "skill_data": {
+          "id": 201272,
+          "rarity": 1,
+          "group_id": 20127,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==1&phase<=1&change_order_onetime>0&accumulatetime>=5@running_style==1&phase<=1&blocked_side_continuetime>=2&accumulatetime>=5",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Leader's Pride",
+          "skill_desc": "Slightly increase ability to pass or challenge another runner early-race or mid-race. (Front Runner)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202412,
+        "skill_data": {
+          "id": 202412,
+          "rarity": 1,
+          "group_id": 20241,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==2&order>=2&distance_diff_top<=5&distance_rate>=60&phase==1",
+          "skill_time_active": 40000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 500,
+          "skill_name": "Aspire",
+          "skill_desc": "Very slightly increase velocity for a medium duration when positioned 2nd or later and within 2 lengths of the lead just before late-race. (Pace Chaser)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202432,
+        "skill_data": {
+          "id": 202432,
+          "rarity": 1,
+          "group_id": 20243,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&running_style==2&phase_laterhalf_random==1&distance_diff_top<=10",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 500,
+          "skill_name": "Steady Gait",
+          "skill_desc": "Very slightly increase velocity and acceleration upon approaching late-race when leading or within 4 lengths of the lead. (Pace, Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202462,
+        "skill_data": {
+          "id": 202462,
+          "rarity": 1,
+          "group_id": 20246,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==1&is_finalcorner==1&corner==0&order==1&bashin_diff_behind<=1",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 2500,
+          "skill_name": "Firm Resolve",
+          "skill_desc": "Moderately increase velocity when leading on the final straight and there's another runner within 1 length behind. (Front Runner)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "stat_hint",
+        "stats": [
+          {
+            "stat_id": "Stamina",
+            "value": 6
+          },
+          {
+            "stat_id": "Guts",
+            "value": 2
+          }
+        ]
+      }
+    ],
+    "hints_event_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 200552,
+        "skill_data": {
+          "id": 200552,
+          "rarity": 1,
+          "group_id": 20055,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "running_style==1&is_finalcorner_random==1&order==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Final Push",
+          "skill_desc": "Slightly increase ability to keep the lead on the final corner. (Front Runner)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200731,
+        "skill_data": {
+          "id": 200731,
+          "rarity": 2,
+          "group_id": 20073,
+          "icon_id": 20012,
+          "grade_value": 508,
+          "condition_1": "distance_type==3&is_finalcorner==1&overtake_target_time>=2",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 3500,
+          "skill_name": "Unyielding",
+          "skill_desc": "Increase velocity and very slightly increase acceleration when pressured on the final corner or later. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201601,
+        "skill_data": {
+          "id": 201601,
+          "rarity": 1,
+          "group_id": 20160,
+          "icon_id": 20041,
+          "grade_value": 217,
+          "condition_1": "activate_count_start>=3",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 31,
+          "ability_value": 2000,
+          "skill_name": "Groundwork",
+          "skill_desc": "Slightly increase acceleration after activating many skills early-race."
+        },
+        "hint_level": 1
+      }
+    ],
+    "unique_effects": [
+      {
+        "level_unlocked": "2lb",
+        "effects": [
+          {
+            "type": 101,
+            "type_name": "Conditional Bonus (Friendship-Gauge / Trigger)",
+            "value": 80,
+            "value_1": 3,
+            "value_2": 2,
+            "value_3": 0,
+            "value_4": 0
+          }
+        ]
+      }
+    ],
+    "all_events": {
+      "dates": [],
+      "chain_events": [
+        {
+          "name": "By the People",
+          "choices": [
+            {
+              "option": "",
+              "rewards": [
+                {
+                  "type": "Potential",
+                  "value": "+20"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1104
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "No Way Home",
+          "choices": [
+            {
+              "option": "待ち合わせには間に合いそう？",
+              "rewards": [
+                {
+                  "type": "Speed",
+                  "value": "+10"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 200552
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1104
+                }
+              ]
+            },
+            {
+              "option": "電車が苦手な気持ち……よくわかるよ",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "-5"
+                },
+                {
+                  "type": "Guts",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+10",
+                  "detail": 1104
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kindred Connection",
+          "choices": [
+            {
+              "option": "",
+              "rewards": [
+                {
+                  "type": "Speed",
+                  "value": "+10"
+                },
+                {
+                  "type": "Guts",
+                  "value": "+10"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 200731
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1104
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "random_events": [
+        {
+          "name": "Ace vs. Speech",
+          "choices": [
+            {
+              "option": "すごいな！手を加えれば更によくなるよ！",
+              "rewards": [
+                {
+                  "type": "Mood",
+                  "value": "+2"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1104
+                }
+              ]
+            },
+            {
+              "option": "（根気強く最後まで聞いてみよう）",
+              "rewards": [
+                {
+                  "type": "Guts",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1104
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ace vs. Bellyacher",
+          "choices": [
+            {
+              "option": "おかげで落ち着いて食べられる！",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1104
+                }
+              ]
+            },
+            {
+              "option": "助かったよ……固まって動けなかったから",
+              "rewards": [
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 201601
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1104
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "special_events": []
+    }
+  },
+  {
+    "id": 30136,
+    "chara_id_card": 1083,
+    "rarity": 3,
+    "effect_table_id": 30136,
+    "unique_effect_id": 30136,
+    "command_id": 103,
+    "skill_set_id": 9081083,
+    "support_card_type": 1,
+    "card_chara_name": "Symboli Kris S",
+    "prefered_type_id": 3,
+    "prefered_type": "Guts",
+    "effects": [
+      {
+        "0lb": 15,
+        "1lb": 16,
+        "2lb": 18,
+        "3lb": 20,
+        "mlb": 20,
+        "type": 1,
+        "type_name": "Friendship Bonus"
+      },
+      {
+        "0lb": -1,
+        "1lb": -1,
+        "2lb": -1,
+        "3lb": 5,
+        "mlb": 10,
+        "type": 8,
+        "type_name": "Training Effectiveness"
+      },
+      {
+        "0lb": 25,
+        "1lb": 26,
+        "2lb": 27,
+        "3lb": 28,
+        "mlb": 30,
+        "type": 12,
+        "type_name": "Initial Guts"
+      },
+      {
+        "0lb": 25,
+        "1lb": 26,
+        "2lb": 27,
+        "3lb": 28,
+        "mlb": 30,
+        "type": 14,
+        "type_name": "Initial Friendship Gauge"
+      },
+      {
+        "0lb": 2,
+        "1lb": 2,
+        "2lb": 2,
+        "3lb": 2,
+        "mlb": 2,
+        "type": 17,
+        "type_name": "Hint Levels"
+      },
+      {
+        "0lb": 30,
+        "1lb": 33,
+        "2lb": 36,
+        "3lb": 40,
+        "mlb": 40,
+        "type": 18,
+        "type_name": "Hint Frequency"
+      },
+      {
+        "0lb": 50,
+        "1lb": 53,
+        "2lb": 57,
+        "3lb": 61,
+        "mlb": 65,
+        "type": 19,
+        "type_name": "Specialty Priority"
+      },
+      {
+        "0lb": -1,
+        "1lb": 1,
+        "2lb": 1,
+        "3lb": 1,
+        "mlb": 1,
+        "type": 30,
+        "type_name": "Skill Point Bonus"
+      }
+    ],
+    "hints_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 201112,
+        "skill_data": {
+          "id": 201112,
+          "rarity": 1,
+          "group_id": 20111,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Medium Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201392,
+        "skill_data": {
+          "id": 201392,
+          "rarity": 1,
+          "group_id": 20139,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==3&all_corner_random==1",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Late Surger Corners ○",
+          "skill_desc": "Slightly increase velocity on a corner. (Late Surger)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201412,
+        "skill_data": {
+          "id": 201412,
+          "rarity": 1,
+          "group_id": 20141,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==3&up_slope_random==1",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "1,500,000 CC",
+          "skill_desc": "Slightly increase velocity on an uphill. (Late Surger)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 201702,
+        "skill_data": {
+          "id": 201702,
+          "rarity": 1,
+          "group_id": 20170,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&is_lastspurt==1&corner==0&order_rate>=20&order_rate<=60",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "All I've Got",
+          "skill_desc": "Slightly increase velocity when well-positioned on a straight in the last spurt. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202092,
+        "skill_data": {
+          "id": 202092,
+          "rarity": 1,
+          "group_id": 20209,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "distance_type==3&phase==1&order_rate<=80&order_rate>=30&blocked_side_continuetime>=2",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Fighting Spirit",
+          "skill_desc": "When engaged in a challenge midpack mid-race, very slightly recover endurance and slightly increase velocity. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202122,
+        "skill_data": {
+          "id": 202122,
+          "rarity": 1,
+          "group_id": 20212,
+          "icon_id": 20011,
+          "grade_value": 217,
+          "condition_1": "running_style==3&distance_rate_after_random==50&order_rate>=30&order_rate<=80",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 1500,
+          "skill_name": "Fearless",
+          "skill_desc": "When positioned in the midpack during the second half of the race, slightly increase velocity and very minimally increase acceleration. (Late Surger)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "stat_hint",
+        "stats": [
+          {
+            "stat_id": "Stamina",
+            "value": 1
+          },
+          {
+            "stat_id": "Guts",
+            "value": 1
+          },
+          {
+            "stat_id": "Intelligence",
+            "value": 6
+          }
+        ]
+      }
+    ],
+    "hints_event_table": [
+      {
+        "type": "skill_hint",
+        "skill_id": 201122,
+        "skill_data": {
+          "id": 201122,
+          "rarity": 1,
+          "group_id": 20112,
+          "icon_id": 20091,
+          "grade_value": 129,
+          "condition_1": "distance_type==3&phase_random==0",
+          "skill_time_active": 30000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 8,
+          "ability_value": 100000,
+          "skill_name": "Hawkeye",
+          "skill_desc": "Moderately widen field of view with heightened observation early-race. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 202091,
+        "skill_data": {
+          "id": 202091,
+          "rarity": 2,
+          "group_id": 20209,
+          "icon_id": 20012,
+          "grade_value": 508,
+          "condition_1": "distance_type==3&phase==1&order_rate<=80&order_rate>=30&blocked_side_continuetime>=2",
+          "skill_time_active": 24000,
+          "skill_cooldown_time": 5000000,
+          "ability_type": 27,
+          "ability_value": 3500,
+          "skill_name": "Burning Soul",
+          "skill_desc": "Moderately recover endurance and increase velocity when engaging in a challenge midpack mid-race. (Medium)"
+        },
+        "hint_level": 1
+      },
+      {
+        "type": "skill_hint",
+        "skill_id": 200222,
+        "skill_data": {
+          "id": 200222,
+          "rarity": 1,
+          "group_id": 20022,
+          "icon_id": 10041,
+          "grade_value": 129,
+          "condition_1": "weather==2",
+          "skill_time_active": -1,
+          "skill_cooldown_time": 0,
+          "ability_type": 4,
+          "ability_value": 400000,
+          "skill_name": "Cloudy Days ○",
+          "skill_desc": "Moderately increase performance in cloudy weather."
+        },
+        "hint_level": 1
+      }
+    ],
+    "unique_effects": [
+      {
+        "level_unlocked": "2lb",
+        "effects": [
+          {
+            "type": 101,
+            "type_name": "Conditional Bonus (Friendship-Gauge / Trigger)",
+            "value": 80,
+            "value_1": 6,
+            "value_2": 2,
+            "value_3": 0,
+            "value_4": 0
+          }
+        ]
+      }
+    ],
+    "all_events": {
+      "dates": [],
+      "chain_events": [
+        {
+          "name": "A Strange Day at Tracen Academy",
+          "choices": [
+            {
+              "option": "いい先輩だなと思って",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1083
+                }
+              ]
+            },
+            {
+              "option": "付き合い、いいんだな",
+              "rewards": [
+                {
+                  "type": "Stamina",
+                  "value": "+5"
+                },
+                {
+                  "type": "Guts",
+                  "value": "+10"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1083
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "An Unexpected Day at Tracen Academy",
+          "choices": [
+            {
+              "option": "",
+              "rewards": [
+                {
+                  "type": "Stamina",
+                  "value": "+7"
+                },
+                {
+                  "type": "Guts",
+                  "value": "+7"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 201122
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1083
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Welcome to Tracen Academy",
+          "choices": [
+            {
+              "option": "",
+              "rewards": [
+                {
+                  "type": "Stamina",
+                  "value": "+7"
+                },
+                {
+                  "type": "Guts",
+                  "value": "+7"
+                },
+                {
+                  "type": "Potential",
+                  "value": "+10"
+                },
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 202091
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1083
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "random_events": [
+        {
+          "name": "A Professional's Feelings",
+          "choices": [
+            {
+              "option": "めげないんだな",
+              "rewards": [
+                {
+                  "type": "Guts",
+                  "value": "+25"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1083
+                }
+              ]
+            },
+            {
+              "option": "……元気出して",
+              "rewards": [
+                {
+                  "type": "Energy",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1083
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "A Professional's Creed",
+          "choices": [
+            {
+              "option": "……すごい体力だな",
+              "rewards": [
+                {
+                  "type": "Stamina",
+                  "value": "+15"
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1083
+                }
+              ]
+            },
+            {
+              "option": "曇りの日用のシャンプーまであるのか？",
+              "rewards": [
+                {
+                  "type": "Skill Hint",
+                  "value": "+1",
+                  "detail": 200222
+                },
+                {
+                  "type": "Bond",
+                  "value": "+5",
+                  "detail": 1083
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "special_events": []
+    }
   }
 ]

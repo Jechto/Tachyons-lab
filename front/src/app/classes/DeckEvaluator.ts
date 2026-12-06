@@ -358,7 +358,8 @@ export class DeckEvaluator {
         // returns early on an exception path.
         this.lastVariance = null;
 
-        let eventEffectiveness = 0;
+        const wisdom = TrainingData.getWisdomBonuses(scenarioName);
+        let eventEffectiveness = wisdom?.eventEffectiveness ?? 0;
         let eventRecovery = 0;
         let energyCostReduction = 0; // summed as a fraction (cardBonus/100)
         let flatEnergyCostReduction = 0; // flat magnitude (e.g. Light Hello -30); not a fraction
@@ -649,7 +650,7 @@ eventEffectiveness += (card.cardBonus["Event Effectiveness"] !== -1
         const computeMaxTrainingTurns = (r: number): number => {
             if (energyPerTraining <= 0.001) return totalPlayableTurns;
             const n = Math.floor(
-                (DeckEvaluator.ENERGY_START + totalPlayableTurns * r) /
+                (DeckEvaluator.ENERGY_START + (wisdom?.careerEnergy ?? 0) + totalPlayableTurns * r) /
                 (energyPerTraining + r),
             );
             return Math.max(Math.min(n, totalPlayableTurns), totalPlayableTurns - 30);
@@ -873,6 +874,11 @@ eventEffectiveness += (card.cardBonus["Event Effectiveness"] !== -1
         // Add race rewards
         const careerRaces = TrainingData.getRaceCareerRewards(scenarioName);
         const careerRacesFixed = TrainingData.getRaceCareerRewardsFixed(scenarioName);
+        // Scenario races run alongside trainee goals. The table contains the
+        // career total so end-of-turn races can pay out without costing a turn.
+        careerRaces.scenarioRaces?.forEach((reward, i) => {
+            totalStatsGained[DeckEvaluator.CAREER_STAT_KEYS[i]]! += reward * (1 + raceBonus);
+        });
         const finaleRace = careerRaces.finaleRace || [0, 0, 0, 0, 0, 0];
         const careerRace = careerRaces.careerRace || [0, 0, 0, 0, 0, 0];
         const g1Rewards = careerRaces.G1 || [0, 0, 0, 0, 0, 0];
@@ -982,6 +988,7 @@ eventEffectiveness += (card.cardBonus["Event Effectiveness"] !== -1
         totalStatsGained.Power += scenarioBonus.Power || 0;
         totalStatsGained.Guts += scenarioBonus.Guts || 0;
         totalStatsGained.Wit! += scenarioBonus.Intelligence || 0;
+        totalStatsGained["Skill Points"]! += scenarioBonus["Skill Points"] || 0;
 
         const scenarioDistributedBonus = TrainingData.getScenarioTrainingDistributedBonusStats(scenarioName);
         if (scenarioDistributedBonus > 0) {
@@ -1054,6 +1061,7 @@ eventEffectiveness += (card.cardBonus["Event Effectiveness"] !== -1
         optionalRaces: {G1: number, G2or3: number, PreOPorOP: number} = {G1: 0, G2or3: 0, PreOPorOP: 0},
         deckStats?: {Speed: number, Stamina: number, Power: number, Guts: number, Wit: number},
         statWeights?: {Speed: number, Stamina: number, Power: number, Guts: number, Wit: number},
+        scenarioName: string = "URA",
     ): HintResult {
         const totalHintsGained: HintResult = {
             hint_frequency: 0,
@@ -1067,7 +1075,7 @@ eventEffectiveness += (card.cardBonus["Event Effectiveness"] !== -1
         const seenSkillNames = new Set<string>();
 
         for (const card of this.deck) {
-            const hintForCard = card.evaluateCardHints(raceTypes, runningTypes, optionalRaces, deckStats, statWeights);
+            const hintForCard = card.evaluateCardHints(raceTypes, runningTypes, optionalRaces, deckStats, statWeights, scenarioName);
             
             // Accumulate numeric properties
             totalHintsGained.hint_frequency += hintForCard.hint_frequency;

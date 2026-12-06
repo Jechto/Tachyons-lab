@@ -11,6 +11,7 @@ import {
     EventData,
 } from "../types/cardTypes";
 import { SkillHintEvaluator } from "./SkillHintEvaluator";
+import { TrainingData } from "../config/trainingData";
 
 /**
  * SupportCard - Quantitative analysis engine for card performance
@@ -510,11 +511,13 @@ export class SupportCard {
         optionalRaces: {G1: number, G2or3: number, PreOPorOP: number} = {G1: 0, G2or3: 0, PreOPorOP: 0},
         deckStats?: {Speed: number, Stamina: number, Power: number, Guts: number, Wit: number},
         statWeights?: {Speed: number, Stamina: number, Power: number, Guts: number, Wit: number},
+        scenarioName: string = "URA",
     ): HintResult {
         const totalOptionalRaces = optionalRaces.G1 + optionalRaces.G2or3 + optionalRaces.PreOPorOP;
         const maxTrainingTurns = 72 + 6 - 11 - totalOptionalRaces;
+        const wisdomBonus = TrainingData.getWisdomBonuses(scenarioName)?.hintFrequencyBonus ?? 0;
         const hintFreq =
-            (0.075 * (this.cardBonus["Hint Frequency"] + 100)) / 100;
+            (0.075 * (this.cardBonus["Hint Frequency"] + wisdomBonus + 100)) / 100;
         const hintFromEvents = this.eventsStatReward["Skill Hint"] || 0;
 
         let hintLevels = this.cardBonus["Hint Levels"];

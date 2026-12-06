@@ -1,3 +1,5 @@
+import { grandmasters } from "./grandmasters";
+
 // Blue spark configuration: a player can equip up to 6 blue sparks, each tied to
 // a stat (Speed/Stamina/Power/Guts/Wit) with a star rank that grants a cap raise
 // and flat starting stats.
@@ -20,6 +22,7 @@ export const SPARK_BONUSES: Record<SparkStar, { cap: number; stats: number }> = 
 // Training data constants ported from training_data.py
 export class TrainingData {
     private static readonly baseStats = {
+        GrandMasters: grandmasters,
         MANT: {
             name: "Trackblazers",
             // Assuming a 30% stat increase from base stats (megaphone)
@@ -330,6 +333,11 @@ export class TrainingData {
             this.baseStats[scenarioName as keyof typeof this.baseStats]
                 ?.training || {}
         );
+    }
+
+    static getWisdomBonuses(scenarioName: string) {
+        const scenario = this.baseStats[scenarioName as keyof typeof this.baseStats];
+        return scenario && "wisdom" in scenario ? scenario.wisdom : undefined;
     }
 
     static getFacilityMultipliers(

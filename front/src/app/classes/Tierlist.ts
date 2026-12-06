@@ -297,7 +297,8 @@ export class Tierlist {
                         Power: weights.Power || 0,
                         Guts: weights.Guts || 0,
                         Wit: weights.Wit || 0,
-                    }
+                    },
+                    scenarioName,
                 );
                 deck.cards.push({
                     id: card.id,
@@ -329,7 +330,8 @@ export class Tierlist {
                     Power: weights.Power || 0,
                     Guts: weights.Guts || 0,
                     Wit: weights.Wit || 0,
-                }
+                },
+                scenarioName,
             );
         }
 
@@ -410,7 +412,8 @@ export class Tierlist {
                             Power: weights.Power || 0,
                             Guts: weights.Guts || 0,
                             Wit: weights.Wit || 0,
-                        }
+                        },
+                        scenarioName,
                     );
                     const deckHints = tempDeck.evaluateHints(
                         raceTypesArray,
@@ -429,7 +432,8 @@ export class Tierlist {
                             Power: weights.Power || 0,
                             Guts: weights.Guts || 0,
                             Wit: weights.Wit || 0,
-                        }
+                        },
+                        scenarioName,
                     );
 
                     // Calculate delta from empty deck (consistent with deck.score calculation)
